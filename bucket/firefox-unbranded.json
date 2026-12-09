@@ -1,15 +1,15 @@
 {
     "homepage": "https://wiki.mozilla.org/Add-ons/Extension_Signing#Unbranded_Builds",
-    "version": "161_0",
+    "version": "162_0",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.v2.mozilla-release.revision.b00bde68873aedb80bea5c3ff8eba8344b50d3b4.firefox.win64-add-on-devel/artifacts/public/build/target.zip",
-            "hash": "269cb90e345071166706965b0f3ca3013692491bbd44dc65e4f5eb7ec3cfb32c"
+            "url": "https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.v2.mozilla-release.revision.5edea51bc9616b29e820e8c724a5b003c1db90c1.firefox.win64-add-on-devel/artifacts/public/build/target.zip",
+            "hash": "a2f8df84269ba7231511dace23542cfa807fae7dbab5c6713886adf0224717fc"
         },
         "32bit": {
-            "url": "https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.v2.mozilla-release.revision.b00bde68873aedb80bea5c3ff8eba8344b50d3b4.firefox.win32-add-on-devel/artifacts/public/build/target.zip",
-            "hash": "9117d8ad923e587ca9203dcadea7d2d3a47b20aff608fc9a5f8569b684844cbc"
+            "url": "https://firefox-ci-tc.services.mozilla.com/api/index/v1/task/gecko.v2.mozilla-release.revision.5edea51bc9616b29e820e8c724a5b003c1db90c1.firefox.win32-add-on-devel/artifacts/public/build/target.zip",
+            "hash": "73175ab7f5ef6c007e82b3e64824a09cccc48c636de4b38c84cd9e6de13f821a"
         }
     },
     "extract_dir": "firefox",
